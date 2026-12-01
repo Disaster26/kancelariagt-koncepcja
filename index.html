@@ -242,7 +242,7 @@ p{margin:0 0 14px}
 <body>
 <header class="top" id="top">
  <div class="wrap top-in">
-  <a class="logo" href="./" aria-label="G&amp;T Kancelaria Archiwistyczna - strona główna">
+  <a class="logo" href="./" aria-label="G&amp;T Kancelaria Archiwistyczna">
    <b>G&amp;T</b><span>Kancelaria<br>Archiwistyczna</span>
   </a>
   <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button>
@@ -510,7 +510,7 @@ p{margin:0 0 14px}
 (function(){
  var t=document.getElementById('top'),b=document.querySelector('.burger'),n=document.getElementById('nav');
  function s(){t.classList.toggle('solid',window.scrollY>40||n.classList.contains('open'))}
- window.addEventListener('scroll',s,{passive:true});s();
+ window.addEventListener("scroll",s,{passive:true});requestAnimationFrame(s);
  b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':'';s()});
  n.addEventListener('click',function(e){if(e.target.tagName==='A'&&n.classList.contains('open')){n.classList.remove('open');b.setAttribute('aria-expanded','false');document.body.style.overflow='';s()}});
  document.querySelectorAll('.rail,.svc,.team').forEach(function(c){var down=false,sx=0,sl=0;
